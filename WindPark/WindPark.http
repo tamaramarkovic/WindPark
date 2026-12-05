@@ -1,0 +1,6 @@
+@WindPark_HostAddress = http://localhost:5222
+
+GET {{WindPark_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
