@@ -71,7 +71,7 @@ namespace WindPark.Services
 
             var createdUser = await _userManager.FindByNameAsync(userRegister.Username)!;
 
-            var isUserAddedToRole = await _userManager.AddToRoleAsync(createdUser, Constants.RoleAdmin);
+            var isUserAddedToRole = await _userManager.AddToRoleAsync(createdUser, Constants.RoleUser);
 
             if (!isUserAddedToRole.Succeeded)
             {
@@ -198,7 +198,7 @@ namespace WindPark.Services
         /// </summary>
         public async Task<List<User>> AllUsersWithoutAdmin()
         {
-            var allUsers = await _userManager.GetUsersInRoleAsync(Constants.RoleAdmin);
+            var allUsers = await _userManager.GetUsersInRoleAsync(Constants.RoleUser);
             
             return allUsers.ToList();
         }
