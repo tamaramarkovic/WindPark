@@ -131,7 +131,8 @@ namespace WindPark.Services
                 throw new ArgumentException("This turbine does not exist.");
             }
 
-            if(windTurbine.UserId != currentUserId)
+            var isAdmin = _httpContextAccessor.HttpContext?.User.IsInRole(Constants.RoleAdmin) ?? false;
+            if(!isAdmin && windTurbine.UserId != currentUserId)
             {
                 throw new ArgumentException("This turbine is not from this user.");
             }
