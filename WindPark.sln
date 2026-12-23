@@ -3,7 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.8.34525.116
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindPark", "WindPark\WindPark.csproj", "{AF6D8288-2AE6-4955-A73C-8A7A3F11E0F1}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WindPark", "WindPark\WindPark.csproj", "{AF6D8288-2AE6-4955-A73C-8A7A3F11E0F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindPark.Core", "WindPark.Core\WindPark.Core.csproj", "{00675A9B-1D9C-4538-A678-158210207E6F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindPark.Infrastructure", "WindPark.Infrastructure\WindPark.Infrastructure.csproj", "{660E05F5-CC18-46CC-B11E-8EE60598A2C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindPark.Application", "WindPark.Application\WindPark.Application.csproj", "{1152AED8-ACE3-40DA-BC9C-FC6B11138542}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{AF6D8288-2AE6-4955-A73C-8A7A3F11E0F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AF6D8288-2AE6-4955-A73C-8A7A3F11E0F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AF6D8288-2AE6-4955-A73C-8A7A3F11E0F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00675A9B-1D9C-4538-A678-158210207E6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00675A9B-1D9C-4538-A678-158210207E6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00675A9B-1D9C-4538-A678-158210207E6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00675A9B-1D9C-4538-A678-158210207E6F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{660E05F5-CC18-46CC-B11E-8EE60598A2C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{660E05F5-CC18-46CC-B11E-8EE60598A2C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{660E05F5-CC18-46CC-B11E-8EE60598A2C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{660E05F5-CC18-46CC-B11E-8EE60598A2C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1152AED8-ACE3-40DA-BC9C-FC6B11138542}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1152AED8-ACE3-40DA-BC9C-FC6B11138542}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1152AED8-ACE3-40DA-BC9C-FC6B11138542}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1152AED8-ACE3-40DA-BC9C-FC6B11138542}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

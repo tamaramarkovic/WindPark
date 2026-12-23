@@ -22,7 +22,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Migrations\" />
+    <ProjectReference Include="..\WindPark.Application\WindPark.Application.csproj" />
+    <ProjectReference Include="..\WindPark.Core\WindPark.Core.csproj" />
+    <ProjectReference Include="..\WindPark.Infrastructure\WindPark.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

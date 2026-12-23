@@ -4,8 +4,6 @@ using WindPark.Services;
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
-using Microsoft.VisualBasic;
-using WindPark.Models;
 
 namespace WindPark.Controllers
 {
